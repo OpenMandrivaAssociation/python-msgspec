@@ -1,7 +1,7 @@
 %undefine _debugsource_packages
 
 Name:		python-msgspec
-Version:	0.21.1
+Version:	0.22.0
 Release:	1
 Summary:	Fast serialization and validation (JSON, MessagePack, YAML, TOML)
 License:	BSD-3-Clause
