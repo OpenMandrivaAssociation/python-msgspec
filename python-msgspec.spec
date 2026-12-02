@@ -2,11 +2,11 @@
 
 Name:		python-msgspec
 Version:	0.22.0
-Release:	1
+Release:	2
 Summary:	Fast serialization and validation (JSON, MessagePack, YAML, TOML)
 License:	BSD-3-Clause
 Group:		Development/Python
-URL:		https://jcristharif.com/msgspec/
+URL:		https://github.com/msgspec/msgspec
 Source0:	https://files.pythonhosted.org/packages/source/m/msgspec/msgspec-%{version}.tar.gz
 BuildSystem:	python
 BuildRequires:	python
